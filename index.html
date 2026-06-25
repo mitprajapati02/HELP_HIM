@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Prep Master - 30-Day Band 7.0 Tracker</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo-area">
+        <div class="logo-icon">7.0</div>
+        <div class="logo-text">
+          <h2>IELTS Prep</h2>
+          <span>Target Band: 7.0+</span>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <a href="#dashboard" class="nav-item active" data-tab="dashboard">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M3 13h1v7c0 1.103.897 2 2 2h12c1.103 0 2-.897 2-2v-7h1a1 1 0 0 0 .707-1.707l-9-9a.999.999 0 0 0-1.414 0l-9 9A1 1 0 0 0 3 13zm7 7v-5h4v5h-4zm2-15.586 6 6V20h-2v-5a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v5H6v-9.586l6-6z"/></svg>
+          Dashboard
+        </a>
+        <a href="#planner" class="nav-item" data-tab="planner">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M19 4h-3V2h-2v2h-4V2H8v2H5c-1.103 0-2 .897-2 2v14c0 1.103.897 2 2 2h14c1.103 0 2-.897 2-2V6c0-1.103-.897-2-2-2zm-1 15H6v-5h12v5zm0-7H6V8h12v4z"/></svg>
+          30-Day Planner
+        </a>
+        <a href="#diagnostics" class="nav-item" data-tab="diagnostics">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.103 0-2 .897-2 2v14c0 1.103.897 2 2 2h14c1.103 0 2-.897 2-2V5c0-1.103-.897-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
+          Diagnostic Tracker
+        </a>
+        <a href="#speaking" class="nav-item" data-tab="speaking">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2c-3.859 0-7 3.141-7 7 0 1.823.708 3.524 1.962 4.821L6 22l6-3 6 3-1.021-8.199C18.274 12.551 19 10.835 19 9c0-3.859-3.141-7-7-7zm0 12c-2.757 0-5-2.243-5-5s2.243-5 5-5 5 2.243 5 5-2.243 5-5 5z"/></svg>
+          Speaking Gym
+        </a>
+        <a href="#writing" class="nav-item" data-tab="writing">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M19.045 7.401c.378-.378.586-.88.586-1.414s-.208-1.036-.586-1.414l-1.586-1.586c-.378-.378-.88-.586-1.414-.586s-1.036.208-1.413.585L4 13.585V18h4.413L19.045 7.401zm-3-3 1.586 1.586-1.586 1.586-1.586-1.586L16.045 4.401zM6 16v-1.585l7.04-7.04 1.586 1.586L7.587 16H6zm-2 4h16v2H4z"/></svg>
+          Writing Lab
+        </a>
+        <a href="#grammar" class="nav-item" data-tab="grammar">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2c-5.514 0-10 4.486-10 10s4.486 10 10 10 10-4.486 10-10-4.486-10-10-10zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          Grammar & Vocab
+        </a>
+        <a href="#resources" class="nav-item" data-tab="resources">
+          <svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm1 17.93c-3.955-.496-7-3.886-7-7.93 0-.62.078-1.22.215-1.792L9.93 13.5c.045.07.094.137.147.202L8.2 16.7c-.22.27-.17.68.1.9s.68.17.9-.1l1.838-2.757c.307.067.625.107.962.107 1.1 0 2-.9 2-2 0-.25-.05-.49-.13-.71l2.45-2.45c.42.34.78.78 1.05 1.28l-2.07 1.03c-.27.13-.38.46-.25.73.13.27.46.38.73.25l2.44-1.22c.28.84.43 1.74.43 2.68v.06c0 3.955-3.045 7.346-7 7.93zM18.845 9H16v-2c0-.55-.45-1-1-1h-2v2c0 .55-.45 1-1 1H8v2c0 .55-.45 1-1 1h.142c.316.597.747 1.127 1.272 1.558l-1.34-1.34C7.03 10.74 7 10.38 7 10c0-2.206 1.794-4 4-4v-.5C11 4.67 11.67 4 12.5 4h1c.83 0 1.5.67 1.5 1.5V6h1.5C17.98 6 19 7.02 19 8.5c0 .17-.017.33-.047.5z"/></svg>
+          Resource Hub
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="streak-badge">
+          <svg viewBox="0 0 24 24"><path d="M12.001 2.002c-4.482.003-8.156 3.655-8.156 8.157 0 2.215.897 4.227 2.348 5.69l.067.062L5 22l6.598-2.199L12.001 20l.403-.201L19 22l-1.26-6.089.067-.062c1.451-1.463 2.348-3.475 2.348-5.69 0-4.502-3.673-8.154-8.154-8.157zm0 2.002c3.396.002 6.152 2.76 6.152 6.155 0 1.637-.643 3.125-1.688 4.223l-.116.12-.423-.105c-.328-.082-.676-.118-1.025-.102a4.116 4.116 0 0 0-3.329 2.502L11 18.001l-.57-.19c-.318-.106-.65-.16-.984-.162l-.427-.002-.12-.124A6.096 6.096 0 0 1 7.247 14.18c-.808-.946-1.398-2.094-1.398-3.871-.001-3.395 2.756-6.153 6.152-6.155z"/></svg>
+          <div class="streak-info">
+            <span class="lbl">STREAK</span>
+            <span class="val" id="streak-val">0 Days</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top header bar -->
+      <header class="app-header">
+        <div class="header-left">
+          <h1 id="page-title">IELTS Dashboard</h1>
+          <p id="page-subtitle" class="subtitle">Your 30-day target band 7.0 dashboard</p>
+        </div>
+        <div class="header-right">
+          <div class="target-days">
+            <div class="progress-circle-mini">
+              <svg viewBox="0 0 36 36" class="circular-chart">
+                <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                <path class="circle" id="overall-progress-circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                <text x="18" y="20.35" class="percentage" id="overall-progress-text">0%</text>
+              </svg>
+            </div>
+            <div class="days-left-badge">
+              <span class="days-val" id="days-countdown">30</span>
+              <span class="days-lbl">Days Left</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Active Content Container -->
+      <div class="content-container">
+
+        <!-- 1. DASHBOARD VIEW -->
+        <section id="dashboard" class="tab-content active">
+          <div class="dashboard-grid">
+            
+            <!-- Quick Summary Card -->
+            <div class="card summary-card glass">
+              <h3>Exam Countdown</h3>
+              <div class="countdown-display">
+                <span class="countdown-date">July 25, 2026</span>
+                <p>Prepare step-by-step. Consistency is your key to Band 7.0.</p>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar-header">
+                  <span>30-Day Completion</span>
+                  <span id="progress-percent">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="progress-bar-fill" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Focus Recommendation Card -->
+            <div class="card focus-card glass">
+              <h3>Weakness Diagnostic Alerts</h3>
+              <div class="weakness-alert-box" id="weakness-alert-container">
+                <p class="empty-state">No diagnostic data yet. Start tracking your practice scores in the <a href="#diagnostics" class="tab-link" data-target="diagnostics">Diagnostic Tracker</a> to find your weak spots!</p>
+              </div>
+            </div>
+
+            <!-- Today's Checklist Widget -->
+            <div class="card checklist-card glass">
+              <div class="card-header">
+                <h3>Today's Actions</h3>
+                <span class="current-date-lbl" id="today-date-str">June 25, 2026</span>
+              </div>
+              <div class="today-tasks-list" id="today-checklist-container">
+                <!-- Javascript will insert tasks here -->
+              </div>
+            </div>
+
+            <!-- Speaking Cue Card of the Day -->
+            <div class="card speak-card glass">
+              <div class="card-header">
+                <h3>Daily Speaking Cue Card</h3>
+                <span class="badge speaking-badge">Speaking Part 2</span>
+              </div>
+              <div class="cue-card-widget">
+                <p class="cue-title" id="daily-cue-title">Describe a time when you shared something with someone.</p>
+                <ul class="cue-bullet-list" id="daily-cue-bullets">
+                  <li>Who you shared it with</li>
+                  <li>What you shared</li>
+                  <li>Why you shared it with them</li>
+                  <li>And explain how you felt about sharing it.</li>
+                </ul>
+                <a href="#speaking" class="btn btn-primary btn-sm btn-icon tab-link" data-target="speaking">
+                  <svg viewBox="0 0 24 24" class="btn-svg"><path d="M12 2c-3.859 0-7 3.141-7 7 0 1.823.708 3.524 1.962 4.821L6 22l6-3 6 3-1.021-8.199C18.274 12.551 19 10.835 19 9c0-3.859-3.141-7-7-7z"/></svg>
+                  Go Practice Speaking
+                </a>
+              </div>
+            </div>
+
+            <!-- Tip of the Day -->
+            <div class="card tip-card glass col-span-2">
+              <h3>Band 7.0 Tips & Core Rules</h3>
+              <div class="tips-grid">
+                <div class="tip-item">
+                  <div class="tip-num">01</div>
+                  <div class="tip-body">
+                    <strong>Speaking (Fluency & Coherence)</strong>
+                    <p>Do not pause for more than 2-3 seconds. Use fillers like *"That is an interesting question..."* or *"Let me think about that..."* to keep talking while structure gathers.</p>
+                  </div>
+                </div>
+                <div class="tip-item">
+                  <div class="tip-num">02</div>
+                  <div class="tip-body">
+                    <strong>Writing Task 2 (Grammar)</strong>
+                    <p>To reach Band 7.0, you must demonstrate a mix of simple and complex sentences. Use relative clauses (who, which, that) and conditional clauses (if, unless) extensively.</p>
+                  </div>
+                </div>
+                <div class="tip-item">
+                  <div class="tip-num">03</div>
+                  <div class="tip-body">
+                    <strong>Reading (Time Management)</strong>
+                    <p>Never read the entire passage first. Read the headings, scan the questions for keywords, and then skim search. Spend max 20 minutes per passage.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 2. PLANNER VIEW -->
+        <section id="planner" class="tab-content">
+          <div class="planner-layout">
+            <div class="week-tabs" id="week-selector">
+              <button class="week-tab active" data-week="1">Week 1: Foundations (Days 1-7)</button>
+              <button class="week-tab" data-week="2">Week 2: Deep Dive (Days 8-14)</button>
+              <button class="week-tab" data-week="3">Week 3: Timed Drills (Days 15-21)</button>
+              <button class="week-tab" data-week="4">Week 4: Mock Marathon (Days 22-30)</button>
+            </div>
+
+            <div class="planner-body">
+              <div class="calendar-panel glass">
+                <div class="calendar-grid" id="calendar-days-grid">
+                  <!-- Javascript will populate days here -->
+                </div>
+              </div>
+
+              <div class="day-details-panel glass" id="day-details-container">
+                <div class="empty-state">
+                  <p>Click on a day in the calendar to view details and check off preparation tasks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. DIAGNOSTICS VIEW -->
+        <section id="diagnostics" class="tab-content">
+          <div class="diagnostics-layout">
+            <div class="info-alert glass">
+              <div class="alert-icon">💡</div>
+              <div class="alert-content">
+                <strong>Why Diagnostic Logs Matter:</strong> Band 7.0 requires no weak sections. Identify question-level weaknesses by logging your scores from mock tests. The application will compute your percentage accuracy and automatically highlight where you are bleeding bands.
+              </div>
+            </div>
+
+            <div class="diagnostics-grid">
+              
+              <!-- Log Score Form -->
+              <div class="card log-score-card glass">
+                <h3>Log Practice Session</h3>
+                <form id="score-log-form" class="themed-form">
+                  <div class="form-group">
+                    <label for="log-module">Module</label>
+                    <select id="log-module" required>
+                      <option value="" disabled selected>Select Module</option>
+                      <option value="listening">Listening</option>
+                      <option value="reading">Reading</option>
+                      <option value="writing">Writing</option>
+                      <option value="speaking">Speaking</option>
+                      <option value="grammar">Grammar & Vocab</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="log-subtopic">Sub-Topic / Question Type</label>
+                    <select id="log-subtopic" required disabled>
+                      <option value="" disabled selected>Select a module first</option>
+                    </select>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="log-score">Score / Rating</label>
+                      <input type="number" id="log-score" min="0" step="0.1" placeholder="e.g. 7" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="log-total">Out of (Max Score)</label>
+                      <input type="number" id="log-total" min="1" placeholder="e.g. 10" value="10" required>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="log-notes">Session Notes (Optional)</label>
+                    <input type="text" id="log-notes" placeholder="e.g., Felt rushed at the end">
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-block">Add Log Entry</button>
+                </form>
+              </div>
+
+              <!-- Diagnostics Summary Table/List -->
+              <div class="card analysis-card glass col-span-2">
+                <h3>Sub-Topic Accuracy & Weaknesses</h3>
+                <div class="diagnostics-table-container">
+                  <table class="diagnostics-table">
+                    <thead>
+                      <tr>
+                        <th>Module</th>
+                        <th>Sub-Topic / Question Type</th>
+                        <th>Total Tests</th>
+                        <th>Avg. Accuracy / rating</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody id="diagnostics-tbody">
+                      <!-- Rendered by JS -->
+                    </tbody>
+                  </table>
+                  <div id="diagnostics-empty" class="table-empty-state">
+                    No logs entered yet. Enter practice scores using the form on the left.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Log History list -->
+              <div class="card history-card glass col-span-3">
+                <div class="card-header">
+                  <h3>Log History</h3>
+                  <button id="clear-logs-btn" class="btn btn-secondary btn-sm">Clear History</button>
+                </div>
+                <div class="history-list-wrapper">
+                  <ul class="history-list" id="history-items-container">
+                    <!-- Rendered by JS -->
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. SPEAKING GYM -->
+        <section id="speaking" class="tab-content">
+          <div class="speaking-layout">
+            
+            <div class="speaking-sidebar glass">
+              <h3>Speaking Part Selection</h3>
+              <div class="speaking-tabs">
+                <button class="speak-part-btn active" data-part="1">Part 1: Basic Interview</button>
+                <button class="speak-part-btn" data-part="2">Part 2: Cue Cards (Long Turn)</button>
+                <button class="speak-part-btn" data-part="3">Part 3: Discussion</button>
+              </div>
+              
+              <div class="topic-scroller">
+                <ul class="topic-list" id="speaking-topic-list">
+                  <!-- Rendered by JS -->
+                </ul>
+              </div>
+            </div>
+
+            <div class="speaking-main-panel glass">
+              
+              <div id="active-speaking-prompt">
+                <div class="speaking-header">
+                  <span class="badge" id="speaking-part-badge">Part 2 Cue Card</span>
+                  <h3 id="speaking-topic-title">Describe an interesting old object you have in your house</h3>
+                </div>
+                
+                <div class="cue-card-box" id="speaking-cue-card-box">
+                  <p>You should say:</p>
+                  <ul id="speaking-cue-card-bullets">
+                    <li>What it is</li>
+                    <li>Where it came from</li>
+                    <li>How long it has been in your house</li>
+                    <li>And explain why you think it is interesting.</li>
+                  </ul>
+                </div>
+
+                <!-- Timers & Controls -->
+                <div class="speaking-timer-section">
+                  <div class="timer-card">
+                    <span class="timer-label">Preparation Timer</span>
+                    <span class="timer-clock" id="prep-timer">01:00</span>
+                    <button class="btn btn-secondary btn-sm" id="btn-start-prep">Start Prep</button>
+                  </div>
+                  <div class="timer-card">
+                    <span class="timer-label">Speech Timer</span>
+                    <span class="timer-clock" id="speech-timer">02:00</span>
+                    <button class="btn btn-secondary btn-sm" id="btn-start-speech">Start Speech</button>
+                  </div>
+                </div>
+
+                <!-- Voice Recorder Interface -->
+                <div class="voice-recorder-widget">
+                  <div class="recorder-visualizer">
+                    <div class="visualizer-bar-container" id="visualizer-bars">
+                      <!-- animated bars when recording -->
+                      <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+                    </div>
+                    <span id="recording-status">Recorder Idle</span>
+                  </div>
+
+                  <div class="recorder-controls">
+                    <button class="btn btn-danger record-btn" id="btn-record">
+                      <svg viewBox="0 0 24 24"><path d="M12 2c-1.654 0-3 1.346-3 3v7c0 1.654 1.346 3 3 3s3-1.346 3-3V5c0-1.654-1.346-3-3-3zm5 10c0 2.757-2.243 5-5 5s-5-2.243-5-5H5c0 3.527 2.613 6.453 6 6.92v2.08h-2v2h6v-2h-2v-2.08c3.387-.467 6-3.393 6-6.92h-2z"/></svg>
+                      Record Voice
+                    </button>
+                    <button class="btn btn-secondary" id="btn-stop-record" disabled>Stop</button>
+                    <audio id="speaking-playback" controls></audio>
+                  </div>
+
+                  <div class="evaluation-criteria">
+                    <h4>Self-Evaluation Checklist for Band 7.0</h4>
+                    <div class="checkbox-group">
+                      <label class="check-container">
+                        <input type="checkbox" id="eval-fluency"> Fluency: Spoke without long pauses, repetition, or self-correction.
+                        <span class="checkmark"></span>
+                      </label>
+                      <label class="check-container">
+                        <input type="checkbox" id="eval-vocab"> Vocabulary: Used some idiomatic expressions and collocations.
+                        <span class="checkmark"></span>
+                      </label>
+                      <label class="check-container">
+                        <input type="checkbox" id="eval-grammar"> Grammar: Utilized complex structures (e.g. conditional, relative clauses).
+                        <span class="checkmark"></span>
+                      </label>
+                      <label class="check-container">
+                        <input type="checkbox" id="eval-pronounce"> Pronunciation: Clearly understood throughout with natural intonation.
+                        <span class="checkmark"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 5. WRITING LAB -->
+        <section id="writing" class="tab-content">
+          <div class="writing-layout">
+            <div class="writing-sidebar glass">
+              <h3>Writing Prompts</h3>
+              <div class="writing-selector">
+                <button class="write-tab-btn active" data-task="task1">Task 1: Reports & Letters</button>
+                <button class="write-tab-btn" data-task="task2">Task 2: Academic Essays</button>
+              </div>
+              <ul class="writing-prompt-list" id="writing-prompt-list">
+                <!-- Rendered by JS -->
+              </ul>
+            </div>
+
+            <div class="writing-main glass">
+              <div class="writing-header">
+                <span class="badge" id="writing-badge">Task 2 (Essay)</span>
+                <h3 id="writing-prompt-title">Topic Prompt</h3>
+                <p id="writing-prompt-desc" class="desc-text"></p>
+              </div>
+
+              <div class="editor-area">
+                <div class="editor-controls">
+                  <div class="word-counter">
+                    <span class="count-val" id="word-count">0</span> words 
+                    <span class="count-min" id="word-min-label">(Min 250)</span>
+                  </div>
+                  <div class="editor-timer">
+                    Time elapsed: <span id="writing-timer-clock">00:00</span>
+                    <button class="btn btn-secondary btn-xs" id="btn-toggle-writing-timer">Start Timer</button>
+                  </div>
+                </div>
+                <textarea id="writing-textarea" placeholder="Type your response here... Structure it: Introduction, Body Paragraph 1 (with supporting ideas), Body Paragraph 2, Conclusion."></textarea>
+              </div>
+
+              <div class="writing-footer-controls">
+                <button class="btn btn-primary" id="btn-save-draft">Save Draft</button>
+                <button class="btn btn-secondary" id="btn-clear-draft">Clear Editor</button>
+              </div>
+
+              <!-- Writing Criteria Info Card -->
+              <div class="criteria-card">
+                <h4>Band 7.0 Writing Checklist</h4>
+                <div class="criteria-grid">
+                  <div class="criteria-item">
+                    <h5>Task Response</h5>
+                    <p>Fully addressed all parts of the prompt with a clear position throughout.</p>
+                  </div>
+                  <div class="criteria-item">
+                    <h5>Coherence & Cohesion</h5>
+                    <p>Logical paragraph sequencing and a wide range of cohesive devices (e.g. *Furthermore*, *In contrast*, *Consequently*).</p>
+                  </div>
+                  <div class="criteria-item">
+                    <h5>Lexical Resource</h5>
+                    <p>Used sophisticated collocations, advanced vocabulary, and avoided spelling errors.</p>
+                  </div>
+                  <div class="criteria-item">
+                    <h5>Grammatical Range</h5>
+                    <p>Used subordinate clauses, passive voice, perfect tenses, and correct punctuation.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. GRAMMAR & VOCAB -->
+        <section id="grammar" class="tab-content">
+          <div class="grammar-layout">
+            <div class="grammar-header glass">
+              <h2>Essential Grammar for IELTS 7.0</h2>
+              <p>Grammar accounts for 25% of your score in both Writing and Speaking. To achieve Band 7.0, you must demonstrate grammatical variety and high accuracy.</p>
+            </div>
+
+            <div class="grammar-categories-grid">
+              
+              <!-- relative clauses card -->
+              <div class="card grammar-card glass">
+                <div class="grammar-card-header">
+                  <span class="grammar-tag">Relative Clauses</span>
+                  <h3>Complex Sentence Building</h3>
+                </div>
+                <div class="grammar-card-body">
+                  <p>Combine sentences to show advanced structures. Use defining and non-defining relative clauses.</p>
+                  <div class="grammar-example">
+                    <span class="bad">Simple (Band 5):</span>
+                    <p>Many children play video games. These children often struggle in school.</p>
+                    <span class="good">Complex (Band 7+):</span>
+                    <p>Children **who** play video games excessively often struggle with academic performance, **which** is a key concern for educators.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- conditionals card -->
+              <div class="card grammar-card glass">
+                <div class="grammar-card-header">
+                  <span class="grammar-tag">Conditionals</span>
+                  <h3>Speculating & Hypothesizing</h3>
+                </div>
+                <div class="grammar-card-body">
+                  <p>Essential for Speaking Part 3 and Writing Task 2 when explaining hypothetical consequences.</p>
+                  <div class="grammar-example">
+                    <span class="bad">Simple (Band 5):</span>
+                    <p>Governments should build libraries. People will read more.</p>
+                    <span class="good">Complex (Band 7+):</span>
+                    <p>**If** governments **were to** build more public libraries, local communities **would** benefit significantly from increased literacy rates.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- passive voice card -->
+              <div class="card grammar-card glass">
+                <div class="grammar-card-header">
+                  <span class="grammar-tag">Passive Voice</span>
+                  <h3>Objectivity & Process Writing</h3>
+                </div>
+                <div class="grammar-card-body">
+                  <p>Crucial for Academic Writing Task 1 (Process diagrams) and describing scientific facts objectively.</p>
+                  <div class="grammar-example">
+                    <span class="bad">Active:</span>
+                    <p>Workers sort the plastic containers into categories.</p>
+                    <span class="good">Passive (Band 7+):</span>
+                    <p>The plastic containers **are sorted** into different categories before they **are transported** to the recycling center.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- modal verbs card -->
+              <div class="card grammar-card glass">
+                <div class="grammar-card-header">
+                  <span class="grammar-tag">Hedging & Modals</span>
+                  <h3>Academic Caution</h3>
+                </div>
+                <div class="grammar-card-body">
+                  <p>Avoid generalization in essays. Use modal verbs to state arguments as probabilities rather than absolute facts.</p>
+                  <div class="grammar-example">
+                    <span class="bad">Generalized:</span>
+                    <p>Tourism destroys local environments and ruins cultures.</p>
+                    <span class="good">Hedged (Band 7+):</span>
+                    <p>Uncontrolled tourism **can potentially** damage local environments and **may lead to** the erosion of traditional values.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Collocations and fillers card -->
+              <div class="card grammar-card glass col-span-2">
+                <div class="grammar-card-header">
+                  <span class="grammar-tag">Speaking Fillers & Collocations</span>
+                  <h3>Natural Speaking Fillers (Anti-Hesitation)</h3>
+                </div>
+                <div class="grammar-card-body col-two-layout">
+                  <div>
+                    <h4>Fluency Fillers (Buy Thinking Time)</h4>
+                    <ul class="bullets-mini">
+                      <li><strong>To delay answering:</strong> *"Well, to be honest, I haven't given that much thought before, but..."*</li>
+                      <li><strong>To explain difficult topics:</strong> *"That's a rather complex issue, but if I had to guess, I'd say..."*</li>
+                      <li><strong>To recall memories:</strong> *"If my memory serves me right, it happened back in..."*</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4>Band 7.0 Collocations</h4>
+                    <ul class="bullets-mini">
+                      <li><strong>High quality:</strong> *outstanding performance, state-of-the-art*</li>
+                      <li><strong>Problems:</strong> *pose a threat, raise concerns, exacerbate the issue*</li>
+                      <li><strong>Solutions:</strong> *implement policies, reach a consensus, address the root cause*</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. RESOURCE HUB -->
+        <section id="resources" class="tab-content">
+          <div class="resources-layout">
+            <div class="card resources-intro-card glass">
+              <h2>Curated IELTS Study Resources</h2>
+              <p>Maximize your 30-day prep window with official materials, practice portals, and strategies.</p>
+            </div>
+
+            <div class="resources-grid">
+              
+              <div class="card link-card glass">
+                <h3>Official IELTS Practice</h3>
+                <p>Free mock papers, scoring guidance, and registration queries.</p>
+                <div class="link-group">
+                  <a href="https://www.ielts.org/for-test-takers/sample-test-questions" target="_blank" class="btn btn-secondary btn-sm">Official Sample Questions</a>
+                  <a href="https://www.britishcouncil.org" target="_blank" class="btn btn-secondary btn-sm">British Council Portal</a>
+                  <a href="https://www.idp.com" target="_blank" class="btn btn-secondary btn-sm">IDP IELTS Portal</a>
+                </div>
+              </div>
+
+              <div class="card link-card glass">
+                <h3>High-Quality Youtube Coaches</h3>
+                <p>Learn tips directly from experienced IELTS instructors.</p>
+                <div class="link-group">
+                  <a href="https://www.youtube.com/@IELTSLiz" target="_blank" class="btn btn-secondary btn-sm">IELTS Liz (Excellent Strategies)</a>
+                  <a href="https://www.youtube.com/@IELTSAdvantage" target="_blank" class="btn btn-secondary btn-sm">IELTS Advantage (Writing Focus)</a>
+                  <a href="https://www.youtube.com/@E2IELTS" target="_blank" class="btn btn-secondary btn-sm">E2 IELTS (Comprehensive Guide)</a>
+                </div>
+              </div>
+
+              <div class="card link-card glass">
+                <h3>Writing & Reading Resources</h3>
+                <p>Grammar checkers, dictionary collocations, and online reading texts.</p>
+                <div class="link-group">
+                  <a href="https://www.oxfordlearnersdictionaries.com/definition/collocations/" target="_blank" class="btn btn-secondary btn-sm">Oxford Collocations Dictionary</a>
+                  <a href="https://www.bbc.co.uk/learningenglish" target="_blank" class="btn btn-secondary btn-sm">BBC Learning English (Grammar)</a>
+                  <a href="https://www.economist.com" target="_blank" class="btn btn-secondary btn-sm">The Economist (Reading Skim Practice)</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
